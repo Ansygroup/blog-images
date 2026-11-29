@@ -1,1 +1,1 @@
-batch trigger 6 ai2
+batch trigger 7 money2

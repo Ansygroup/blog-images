@@ -1,1 +1,1 @@
-go38
+batch trigger 2 ivo images

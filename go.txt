@@ -1,1 +1,1 @@
-batch trigger 3 kitchen
+batch trigger 4 health2

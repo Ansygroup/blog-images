@@ -1,1 +1,1 @@
-batch trigger 10 ai3
+batch trigger 11 health3

@@ -1,1 +1,1 @@
-batch trigger 7 money2
+batch trigger 8 travel2

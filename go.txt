@@ -1,1 +1,1 @@
-batch trigger 9 kitchen2
+batch trigger 10 ai3
